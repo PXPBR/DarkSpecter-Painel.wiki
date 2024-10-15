@@ -20,4 +20,4 @@ Entre em contato
 
 Se você tiver alguma dúvida ou precisar de suporte, entre em contato comigo pelo Telegram:
 
-👉 [PXPBLACK](t.me/PXPBLACK)
+👉 [PXPBLACK](HTTPS://t.me/PXPBLACK)
